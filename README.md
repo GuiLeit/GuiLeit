@@ -1,59 +1,51 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?text=Welcome!&animation=fadeIn&type=waving&color=gradient&height=100&fontColor=ffffff&fontSize=40"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:2563eb&height=140&section=header&text=Guilherme%20Leite&fontSize=42&fontColor=ffffff&fontAlignY=55&animation=fadeIn" />
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;PHP+%26+Laravel+Enthusiast;React+%26+React+Native+Developer;Data+Science+Explorer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=2563EB&center=true&vCenter=true&width=480&lines=Software+Engineer;Java+%26+Spring+Boot;Distributed+Systems+%26+Microservices;Clean+Architecture+%26+DDD" alt="Typing SVG" />
 </p>
 
-## 🚀 About Me
+**Software Engineer** focused on backend systems, distributed architecture, and the Java ecosystem.
 
-```json
-{
-    "name": "Guilherme Leite de Castro",
-    "role": "Software Engineer",
-    "focus": "Full-Stack Development & Data Science",
-    "currently_working_on": "Building scalable web and mobile applications",
-    "interests": [
-        "Software Engineering", 
-        "Data Science",
-        "Machine learning"
-    ]
-}
-```
+I care about writing clean, maintainable code and designing systems that scale — from REST APIs to event-driven microservices.
 
-<h2>🛠️ Tech Stack</h2>
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="45" height="45"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Laravel.svg/1969px-Laravel.svg.png" alt="Laravel" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/>
-</p>
+---
 
+## Core Stack
 
-## 🤝 Let's Connect!
+**Language & Runtime**
+Java 17+ · Spring Boot · Spring Cloud · Maven
 
-I'm always open to interesting conversations about technology, collaboration opportunities, or just a friendly chat about software development!
+**Architecture & Patterns**
+Microservices · DDD · Event-Driven · REST · Hexagonal Architecture
+
+**Infrastructure**
+Docker · PostgreSQL · MySQL · RabbitMQ
+
+---
+
+## Selected Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [distributed-payment-gateway](https://github.com/GuiLeit/distributed-payment-gateway) | Distributed payment processing with resilience patterns | Java · Spring Boot · Docker |
+| [UrlShortener](https://github.com/GuiLeit/UrlShortener) | URL shortener service built with Spring Boot | Java · Spring Boot |
+| [notionCompassApi](https://github.com/GuiLeit/notionCompassApi) | REST API integrating with Notion | Java · Spring Boot |
+| [PassIn](https://github.com/GuiLeit/PassIn) | Event check-in management API | Java · Spring Boot |
+| [Planner](https://github.com/GuiLeit/Planner) | Trip planning REST API | Java · Spring Boot |
+
+---
+
+## GitHub Stats
 
 <p align="center">
-<a href="mailto:guileitedev@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://www.linkedin.com/in/guilherme-leite-castro/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=GuiLeit&show_icons=true&theme=default&hide_border=true&count_private=true&hide=stars" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuiLeit&layout=compact&theme=default&hide_border=true&hide=html,css,jupyter%20notebook" />
 </p>
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=guilherme-leite-de-castro&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</div>
+---
 
-<p align="center">
-<i>"Code is like humor. When you have to explain it, it's bad." - Cory House</i>
-</p>
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/guilherme-leite-castro/) · [guileitedev@gmail.com](mailto:guileitedev@gmail.com)
