@@ -26,9 +26,11 @@ Docker · PostgreSQL · MySQL · RabbitMQ
 ## GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=GuiLeit&show_icons=true&theme=default&hide_border=true&count_private=true&hide=stars&cache_seconds=1800&rank_icon=github" />
-  &nbsp;
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuiLeit&layout=compact&theme=default&hide_border=true&langs_count=6&hide=html,css,jupyter%20notebook&cache_seconds=1800" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GuiLeit&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2563eb/GuiLeit" alt="Contribution Graph" />
 </p>
 
 ---
