@@ -23,18 +23,6 @@ Microservices · DDD · Event-Driven · REST · Hexagonal Architecture
 **Infrastructure**
 Docker · PostgreSQL · MySQL · RabbitMQ
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GuiLeit&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2563eb/GuiLeit" alt="Contribution Graph" />
-</p>
-
----
-
 ## Contact
 
 <p align="center">
